@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cursos Gratis Datos e IA · evanavas.dev</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <style>
+    :root {
+      --bg: #161616;
+      --sidebar-bg: #1E1E1E;
+      --text: #F4F1EA;
+      --muted: #A3A098;
+      --accent: #F5A623;
+      --border: #2D2D2D;
+      --table-alt: #1C1C1C;
+    }
+
+    body.light-mode {
+      --bg: #F7F5F0;
+      --sidebar-bg: #EFECE4;
+      --text: #1A1A1A;
+      --muted: #5C5A55;
+      --accent: #D98A12;
+      --border: #DCD8CE;
+      --table-alt: #F0EDE6;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      transition: background-color 0.25s, color 0.25s;
+    }
+
+    /* Menú lateral izquierdo */
+    .sidebar {
+      background-color: var(--sidebar-bg);
+      border-right: 1px solid var(--border);
+      color: var(--text);
+    }
+    .sidebar ul li a { color: var(--muted); font-size: 14px; }
+    .sidebar ul li.active > a,
+    .sidebar ul li a:hover { color: var(--accent); font-weight: 600; }
+    .sidebar-toggle { background-color: var(--sidebar-bg); }
+    .sidebar-toggle span { background-color: var(--accent); }
+
+    /* Buscador */
+    .search { border-bottom: 1px solid var(--border) !important; }
+    .search input {
+      background: var(--bg) !important;
+      color: var(--text) !important;
+      border: 1px solid var(--border) !important;
+      border-radius: 6px;
+    }
+
+    /* Contenido y tablas */
+    .markdown-section { max-width: 920px; }
+    .markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section strong {
+      color: var(--text);
+    }
+    .markdown-section a { color: var(--accent); text-decoration: none; }
+    .markdown-section a:hover { text-decoration: underline; }
+    .markdown-section code {
+      background-color: var(--sidebar-bg);
+      color: var(--accent);
+      border-radius: 4px;
+    }
+    .markdown-section table { display: table; width: 100%; border-collapse: collapse; }
+    .markdown-section tr { background-color: var(--bg) !important; border-top: 1px solid var(--border); }
+    .markdown-section tr:nth-child(2n) { background-color: var(--table-alt) !important; }
+    .markdown-section th, .markdown-section td { border: 1px solid var(--border); padding: 10px 12px; }
+    .markdown-section th { color: var(--accent); font-weight: 600; }
+
+    /* Botón modo claro / oscuro */
+    #theme-btn {
+      position: fixed;
+      top: 16px;
+      right: 20px;
+      z-index: 99;
+      background: var(--sidebar-bg);
+      color: var(--text);
+      border: 1px solid var(--accent);
+      padding: 6px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    #theme-btn:hover { background: var(--accent); color: #161616; }
+
+    /* Al imprimir siempre en claro */
+    @media print {
+      body { background: #FFFFFF !important; color: #000000 !important; }
+      .sidebar, #theme-btn, .sidebar-toggle { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <button id="theme-btn" onclick="toggleTheme()">☀️ Modo claro</button>
+  <div id="app">Cargando directorio...</div>
+
+  <script>
+    window.$docsify = {
+      name: 'EVANAVAS.DEV',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      auto2top: true,
+      search: { placeholder: 'Buscar curso...', noData: 'Sin resultados' }
+    };
+
+    function toggleTheme() {
+      const isLight = document.body.classList.toggle('light-mode');
+      localStorage.setItem('theme', isLight ? 'light' : 'dark');
+      document.getElementById('theme-btn').textContent = isLight ? '🌙 Modo oscuro' : '☀️ Modo claro';
+    }
+
+    if (localStorage.getItem('theme') === 'light') {
+      document.body.classList.add('light-mode');
+      document.getElementById('theme-btn').textContent = '🌙 Modo oscuro';
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+</body>
+</html>
