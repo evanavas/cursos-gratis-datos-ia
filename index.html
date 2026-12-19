@@ -40,7 +40,7 @@
       color: var(--text);
       padding-top: 64px;
     }
-    .app-name { display: none; } /* Ocultamos el título azul por defecto */
+    .app-name { display: none; }
 
     /* Caja de perfil con tu foto */
     .profile-box {
@@ -80,39 +80,27 @@
     .sidebar ul li.active > a,
     .sidebar ul li a:hover { color: var(--accent) !important; font-weight: 600; }
 
-    /* Hamburguesa grande arriba a la izquierda */
+    /* Hamburguesa limpia arriba a la izquierda (solo 3 rayas, sin borde) */
     .sidebar-toggle {
-      top: 14px !important;
+      top: 16px !important;
       bottom: auto !important;
       left: 16px !important;
-      width: 42px !important;
-      height: 42px !important;
-      padding: 11px 9px !important;
-      background-color: var(--sidebar-bg) !important;
-      border: 1px solid var(--accent);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      width: 36px !important;
+      height: 36px !important;
+      padding: 6px !important;
+      background-color: transparent !important;
+      border: none !important;
     }
     .sidebar-toggle span {
       background-color: var(--accent) !important;
       height: 2.5px !important;
-      width: 22px !important;
+      width: 24px !important;
       margin-bottom: 5px !important;
+      border-radius: 2px;
     }
     .sidebar-toggle span:last-child { margin-bottom: 0 !important; }
 
-    /* Buscador */
-    .search { border-bottom: 1px solid var(--border) !important; margin-bottom: 16px !important; }
-    .search input {
-      background: var(--bg) !important;
-      color: var(--text) !important;
-      border: 1px solid var(--border) !important;
-      border-radius: 6px;
-    }
-
-    /* Títulos sin azul (blanco en oscuro / carbón en claro) */
+    /* Títulos sin azul */
     .markdown-section { max-width: 920px; padding-top: 60px; }
     .markdown-section h1,
     .markdown-section h2,
@@ -141,7 +129,7 @@
     .markdown-section th, .markdown-section td { border: 1px solid var(--border); padding: 10px 12px; }
     .markdown-section th { color: var(--accent) !important; font-weight: 600; }
 
-    /* Botón modo claro / oscuro arriba a la derecha */
+    /* Botón modo claro / oscuro */
     #theme-btn {
       position: fixed;
       top: 16px;
@@ -172,10 +160,9 @@
   <script>
     window.$docsify = {
       name: 'EVANAVAS.DEV',
-      loadSidebar: true,
+      loadSidebar: 'sidebar.md',
       subMaxLevel: 2,
-      auto2top: true,
-      search: { placeholder: 'Buscar curso...', noData: 'Sin resultados' }
+      auto2top: true
     };
 
     function toggleTheme() {
@@ -190,6 +177,5 @@
     }
   </script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
 </body>
 </html>
