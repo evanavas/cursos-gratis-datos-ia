@@ -17,9 +17,9 @@ Pensado como mi propia hoja de ruta de estudio y compartido en abierto.
 | **Kaggle Learn** | Análisis, Ingeniería de Datos y Machine Learning | `EN` | 🟢 Disponible | [↗](rutas/kaggle.md) |
 | **Claude Academy (Anthropic)** | IA generativa, Prompting, Agentes y Claude Code | `ES` | 🟢 Disponible | [↗](rutas/claude-academy.md) |
 | **Harvard CS50** | Fundamentos completos con proyecto, Python e IA | `EN`/`ES` | 🟢 Disponible | [↗](rutas/harvard-cs50.md) |
-| **Microsoft Learn** | Power BI, Data Warehouses y Azure AI | `ES` | ⚪ Próximamente | [↗](rutas/microsoft-learn.md) |
-| **Google & DeepLearning.AI** | Analytics, Prompting y Agentes de IA | `ES`/`EN` | ⚪ Próximamente | [↗](rutas/google-deeplearning.md) |
-| **IBM SkillsBuild** | Fundamentos de Datos, IA y Ciberseguridad | `ES`/`EN` | ⚪ Próximamente | [↗](rutas/ibm.md) |
+| **Microsoft Learn** | Power BI, Data Warehouses y Azure AI | `ES` | 🟢 Disponible | [↗](rutas/microsoft-learn.md) |
+| **Google & DeepLearning.AI** | Analytics, Prompting y Agentes de IA | `ES`/`EN` | 🟢 Disponible| [↗](rutas/google-deeplearning.md) |
+| **IBM SkillsBuild** | Fundamentos de Datos, IA y Ciberseguridad | `ES`/`EN` | 🟢 Disponible | [↗](rutas/ibm.md) |
 
 ## 🔸 // Plus · Ciberseguridad, Web y Herramientas
 
