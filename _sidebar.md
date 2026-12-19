@@ -1,5 +1,11 @@
-* **evanavas.dev**
-  * [🔸 Inicio · Directorio](/)
+<div class="profile-box">
+  <img src="https://github.com/evanavas.png" alt="Eva Navas" class="profile-avatar">
+  <div class="profile-name">Eva Navas</div>
+  <div class="profile-bio">Diseño Visual · Datos · IA</div>
+</div>
+
+* **Directorio**
+  * [🔸 Inicio](/)
 
 * **Academias y Rutas**
   * [Kaggle Learn](rutas/kaggle.md)
