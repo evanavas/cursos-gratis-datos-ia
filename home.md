@@ -71,22 +71,31 @@ Directorio vivo de **cursos gratuitos de Ciencia de Datos e Inteligencia Artific
 ## 🔸 // Plus · Ciberseguridad, Web y Herramientas
 
 <div class="cards-list">
-  <a href="https://www.freecodecamp.org/espanol/learn/2022/responsive-web-design/" target="_blank" class="academy-card">
+  <a href="#/rutas/cisco" class="academy-card">
     <div class="card-top">
-      <img src="https://img.shields.io/badge/freeCodeCamp-1A1A1A?style=for-the-badge&logo=freecodecamp&logoColor=F4F1EA" alt="freeCodeCamp">
+      <img src="https://img.shields.io/badge/Ciberseguridad-1A1A1A?style=for-the-badge&logo=kalilinux&logoColor=F5A623" alt="Ciberseguridad">
       <span class="card-arrow">↗</span>
     </div>
-    <div class="card-desc"><strong>Desarrollo Web (HTML, CSS y JavaScript).</strong> 5 proyectos obligatorios y certificado gratuito.</div>
+    <div class="card-desc"><strong>Cisco NetAcad, Harvard CS50 e IBM.</strong> Fundamentos de seguridad, redes, Endpoint Security y Ethical Hacking.</div>
+  </a>
+
+  <a href="https://www.freecodecamp.org/espanol/learn/2022/responsive-web-design/" target="_blank" class="academy-card">
+    <div class="card-top">
+      <img src="https://img.shields.io/badge/Desarrollo_Web-1A1A1A?style=for-the-badge&logo=freecodecamp&logoColor=F4F1EA" alt="Desarrollo Web">
+      <span class="card-arrow">↗</span>
+    </div>
+    <div class="card-desc"><strong>HTML, CSS y JavaScript (freeCodeCamp).</strong> 5 proyectos obligatorios y certificado gratuito.</div>
   </a>
 
   <a href="https://skills.github.com/" target="_blank" class="academy-card">
     <div class="card-top">
-      <img src="https://img.shields.io/badge/GitHub_Skills-1A1A1A?style=for-the-badge&logo=github&logoColor=F4F1EA" alt="GitHub Skills">
+      <img src="https://img.shields.io/badge/Git_%26_GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=F4F1EA" alt="Git y GitHub">
       <span class="card-arrow">↗</span>
     </div>
-    <div class="card-desc"><strong>Git, Markdown y GitHub Pages.</strong> Cursos interactivos prácticos directamente en tus repositorios.</div>
+    <div class="card-desc"><strong>GitHub Skills y Microsoft Learn.</strong> Control de versiones, Markdown y GitHub Pages desde cero.</div>
   </a>
 </div>
+
 
 **Haciendo visible lo invisible.**
 
