@@ -38,15 +38,73 @@
       background-color: var(--sidebar-bg);
       border-right: 1px solid var(--border);
       color: var(--text);
+      padding-top: 64px;
     }
-    .sidebar ul li a { color: var(--muted); font-size: 14px; }
+    .app-name { display: none; } /* Ocultamos el título azul por defecto */
+
+    /* Caja de perfil con tu foto */
+    .profile-box {
+      text-align: center;
+      padding: 0 16px 18px 16px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .profile-avatar {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+      object-fit: cover;
+      margin-bottom: 8px;
+    }
+    .profile-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: 0.3px;
+    }
+    .profile-bio {
+      font-size: 12px;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    .sidebar ul li p {
+      color: var(--text) !important;
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    .sidebar ul li a { color: var(--muted) !important; font-size: 14px; }
     .sidebar ul li.active > a,
-    .sidebar ul li a:hover { color: var(--accent); font-weight: 600; }
-    .sidebar-toggle { background-color: var(--sidebar-bg); }
-    .sidebar-toggle span { background-color: var(--accent); }
+    .sidebar ul li a:hover { color: var(--accent) !important; font-weight: 600; }
+
+    /* Hamburguesa grande arriba a la izquierda */
+    .sidebar-toggle {
+      top: 14px !important;
+      bottom: auto !important;
+      left: 16px !important;
+      width: 42px !important;
+      height: 42px !important;
+      padding: 11px 9px !important;
+      background-color: var(--sidebar-bg) !important;
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sidebar-toggle span {
+      background-color: var(--accent) !important;
+      height: 2.5px !important;
+      width: 22px !important;
+      margin-bottom: 5px !important;
+    }
+    .sidebar-toggle span:last-child { margin-bottom: 0 !important; }
 
     /* Buscador */
-    .search { border-bottom: 1px solid var(--border) !important; }
+    .search { border-bottom: 1px solid var(--border) !important; margin-bottom: 16px !important; }
     .search input {
       background: var(--bg) !important;
       color: var(--text) !important;
@@ -54,25 +112,36 @@
       border-radius: 6px;
     }
 
-    /* Contenido y tablas */
-    .markdown-section { max-width: 920px; }
-    .markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section strong {
-      color: var(--text);
+    /* Títulos sin azul (blanco en oscuro / carbón en claro) */
+    .markdown-section { max-width: 920px; padding-top: 60px; }
+    .markdown-section h1,
+    .markdown-section h2,
+    .markdown-section h3,
+    .markdown-section h1 a,
+    .markdown-section h2 a,
+    .markdown-section h3 a,
+    .markdown-section h1 a span,
+    .markdown-section h2 a span,
+    .markdown-section h3 a span,
+    .markdown-section strong {
+      color: var(--text) !important;
     }
-    .markdown-section a { color: var(--accent); text-decoration: none; }
+    .markdown-section a { color: var(--accent) !important; text-decoration: none; }
     .markdown-section a:hover { text-decoration: underline; }
     .markdown-section code {
-      background-color: var(--sidebar-bg);
-      color: var(--accent);
+      background-color: var(--sidebar-bg) !important;
+      color: var(--accent) !important;
       border-radius: 4px;
     }
+
+    /* Tablas */
     .markdown-section table { display: table; width: 100%; border-collapse: collapse; }
     .markdown-section tr { background-color: var(--bg) !important; border-top: 1px solid var(--border); }
     .markdown-section tr:nth-child(2n) { background-color: var(--table-alt) !important; }
     .markdown-section th, .markdown-section td { border: 1px solid var(--border); padding: 10px 12px; }
-    .markdown-section th { color: var(--accent); font-weight: 600; }
+    .markdown-section th { color: var(--accent) !important; font-weight: 600; }
 
-    /* Botón modo claro / oscuro */
+    /* Botón modo claro / oscuro arriba a la derecha */
     #theme-btn {
       position: fixed;
       top: 16px;
@@ -81,7 +150,7 @@
       background: var(--sidebar-bg);
       color: var(--text);
       border: 1px solid var(--accent);
-      padding: 6px 12px;
+      padding: 8px 14px;
       border-radius: 20px;
       cursor: pointer;
       font-size: 13px;
