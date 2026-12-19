@@ -4,7 +4,7 @@
   <div class="profile-bio">Diseño Visual · Datos · IA</div>
 </div>
 
-<a href="#/" class="btn-home">🔸 Inicio</a>
+<a href="#/" class="btn-home">Inicio</a>
 
 <div class="nav-label">Academias y Rutas</div>
 
@@ -80,11 +80,27 @@
 <div class="nav-label">Plus</div>
 
 <details class="nav-accordion">
-  <summary>Ciberseguridad, Web & Git</summary>
+  <summary>Ciberseguridad</summary>
   <div class="nav-links">
     <a href="#/rutas/cisco">Cisco Ciberseguridad</a>
-    <a href="#/rutas/harvard-cs50">CS50 Cybersecurity</a>
-    <a href="https://www.freecodecamp.org/espanol/learn/2022/responsive-web-design/" target="_blank">freeCodeCamp Web ↗</a>
+    <a href="https://cs50.harvard.edu/cybersecurity/" target="_blank">CS50 Cybersecurity ↗</a>
+    <a href="https://skillsbuild.org/students/course-catalog/cybersecurity" target="_blank">IBM Cybersecurity ↗</a>
+  </div>
+</details>
+
+<details class="nav-accordion">
+  <summary>Desarrollo Web</summary>
+  <div class="nav-links">
+    <a href="https://www.freecodecamp.org/espanol/learn/2022/responsive-web-design/" target="_blank">HTML & CSS (freeCodeCamp) ↗</a>
+    <a href="https://www.freecodecamp.org/espanol/learn/javascript-algorithms-and-data-structures-v8/" target="_blank">JavaScript (freeCodeCamp) ↗</a>
+    <a href="https://cs50.harvard.edu/web/" target="_blank">CS50 Web (Harvard) ↗</a>
+  </div>
+</details>
+
+<details class="nav-accordion">
+  <summary>Git y Entornos</summary>
+  <div class="nav-links">
     <a href="https://skills.github.com/" target="_blank">GitHub Skills ↗</a>
+    <a href="https://learn.microsoft.com/es-es/training/paths/intro-to-vc-git/" target="_blank">Git desde cero (Microsoft) ↗</a>
   </div>
 </details>
